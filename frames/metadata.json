@@ -1,0 +1,25 @@
+{
+  "video": "public/character.mp4",
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 94,
+  "background_hex": "#7b0e0f",
+  "background_rgb": [
+    123,
+    14,
+    15
+  ],
+  "center_source_frame": 92,
+  "compass_anchors": {
+    "UP": "F17",
+    "UP-LEFT": "F25",
+    "LEFT": "F33",
+    "DOWN-LEFT": "F40",
+    "DOWN": "F44",
+    "DOWN-RIGHT": "F40 (mirrored)",
+    "RIGHT": "F33 (mirrored)",
+    "UP-RIGHT": "F25 (mirrored)",
+    "CENTER": "F92"
+  },
+  "frames_count": 64
+}
